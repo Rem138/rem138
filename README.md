@@ -17,18 +17,34 @@
 <br />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,py,js,html,css,nodejs,sqlite,git,github,vscode&theme=dark" alt="Stack" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp,py,js,html,css,nodejs,sqlite,git,github,vscode&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cpp,py,js,html,css,nodejs,sqlite,git,github,vscode&theme=light" />
+    <img src="https://skillicons.dev/icons?i=cpp,py,js,html,css,nodejs,sqlite,git,github,vscode&theme=dark" alt="Stack" />
+  </picture>
 </p>
 
 <br />
 
 <p align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=Rem138&show_icons=true&hide_border=true&bg_color=00000000&title_color=ffffff&icon_color=c9d1d9&text_color=8b949e" alt="GitHub Stats" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rem138&layout=compact&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=8b949e" alt="Top Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Rem138&show_icons=true&hide_border=true&bg_color=00000000&title_color=ffffff&icon_color=c9d1d9&text_color=8b949e" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Rem138&show_icons=true&hide_border=true&bg_color=00000000&title_color=1f2328&icon_color=1f2328&text_color=59636e" />
+    <img height="155" src="https://github-readme-stats.vercel.app/api?username=Rem138&show_icons=true&hide_border=true&bg_color=00000000&title_color=1f2328&icon_color=1f2328&text_color=59636e" alt="GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Rem138&layout=compact&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=8b949e" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Rem138&layout=compact&hide_border=true&bg_color=00000000&title_color=1f2328&text_color=59636e" />
+    <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rem138&layout=compact&hide_border=true&bg_color=00000000&title_color=1f2328&text_color=59636e" alt="Top Languages" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Rem138&hide_border=true&background=00000000&ring=ffffff&fire=ffffff&currStreakLabel=c9d1d9&sideLabels=8b949e&currStreakNum=ffffff&sideNums=ffffff&dates=6e7681" alt="GitHub Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Rem138&hide_border=true&background=00000000&ring=ffffff&fire=ffffff&currStreakLabel=c9d1d9&sideLabels=8b949e&currStreakNum=ffffff&sideNums=ffffff&dates=6e7681" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Rem138&hide_border=true&background=00000000&ring=1f2328&fire=1f2328&currStreakLabel=1f2328&sideLabels=59636e&currStreakNum=1f2328&sideNums=1f2328&dates=6e7681" />
+    <img src="https://streak-stats.demolab.com?user=Rem138&hide_border=true&background=00000000&ring=1f2328&fire=1f2328&currStreakLabel=1f2328&sideLabels=59636e&currStreakNum=1f2328&sideNums=1f2328&dates=6e7681" alt="GitHub Streak" />
+  </picture>
 </p>
 
 <br />
@@ -37,6 +53,6 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rem138/rem138/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rem138/rem138/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Rem138/rem138/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Rem138/rem138/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
