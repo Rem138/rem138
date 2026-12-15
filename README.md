@@ -18,9 +18,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp,py,js,html,css,nodejs,sqlite,git,github,vscode&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cpp,py,js,html,css,nodejs,sqlite,git,github,vscode&theme=light" />
-    <img src="https://skillicons.dev/icons?i=cpp,py,js,html,css,nodejs,sqlite,git,github,vscode&theme=dark" alt="Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp%2Cpy%2Cjs%2Chtml%2Ccss%2Cnodejs%2Csqlite%2Cgit%2Cgithub%2Cvscode&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cpp%2Cpy%2Cjs%2Chtml%2Ccss%2Cnodejs%2Csqlite%2Cgit%2Cgithub%2Cvscode&theme=light" />
+    <img src="https://skillicons.dev/icons?i=cpp%2Cpy%2Cjs%2Chtml%2Ccss%2Cnodejs%2Csqlite%2Cgit%2Cgithub%2Cvscode&theme=dark" alt="Stack" />
   </picture>
 </p>
 
